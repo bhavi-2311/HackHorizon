@@ -1,6 +1,7 @@
 # YojanaHub — Rural Empowerment & Skill Awareness Prototype
 
-A mobile-friendly prototype built during a hackathon to help rural youth and households discover **Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)** skill-training opportunities and related livelihood support in one accessible place.
+A mobile-friendly prototype built during a hackathon to help rural youth and households discover **Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)** skill-training opportunities and related livelihood support in one accessible place. 
+Our Team INFOHACK won First Runner-up position for this YojanaHub!!
 
 
 
