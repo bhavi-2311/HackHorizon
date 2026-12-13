@@ -2,7 +2,8 @@
 
 A mobile-friendly prototype built during a hackathon to help rural youth and households discover **Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)** skill-training opportunities and related livelihood support in one accessible place.
 
----
+
+
 
 ## Problem Statement
 
@@ -10,7 +11,6 @@ Rural youth—especially in underserved communities—often face barriers findin
 
 **Goal:** Design a simple, structured mobile experience that makes scheme awareness, eligibility checks, and training discovery easier to understand at a glance.
 
----
 
 ## Key Features & User Flows
 
@@ -19,7 +19,6 @@ Rural youth—especially in underserved communities—often face barriers findin
 - **Training & Opportunity Discovery:** Browseable view of skill tracks/sectors, training center details, and key contacts or resources.
 - **Mobile-First Navigation:** Clean screen flow designed for quick reading and easy thumb navigation on smartphones.
 
----
 
 ## Tech Stack & Tools
 
@@ -27,12 +26,6 @@ Rural youth—especially in underserved communities—often face barriers findin
 - **Data / Content Structure:** Spreadsheet-backed tables (screens, scheme info, FAQs, and directory entries)
 - **Presentation & Pitch:** Hackathon slide deck & live prototype walkthrough
 
----
-https://new-app-vvpk.glide.page/
-
-
-
----
 
 ## What We Built & Pitched
 
